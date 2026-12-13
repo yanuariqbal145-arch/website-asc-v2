@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#080d20">
+<meta name="description" content="ASC Astronomy Space Community — Explore, learn, connect.">
+<title>ASC — Astronomy Space Community V2</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Orbitron:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="space-bg"><div class="stars"></div><div class="stars stars2"></div><div class="nebula"></div></div>
+<header class="topbar">
+ <a class="brand" href="#home"><span class="logo">A<span>✦</span></span><span>ASC<small>ASTRONOMY SPACE COMMUNITY</small></span></a>
+ <button class="menu" id="menu" aria-label="Buka navigasi">☰</button>
+ <nav id="nav"><a href="#home">Beranda</a><a href="#about">Tentang</a><a href="#explore">Eksplorasi</a><a href="#tools">Fitur</a><a href="#join">Gabung</a></nav>
+ <a class="nav-button" href="#join">Gabung ASC ↗</a>
+</header>
+<main>
+<section class="hero wrap" id="home">
+ <div class="hero-text reveal"><div class="eyebrow"><i></i> EXPLORE • LEARN • CONNECT</div><h1>Jelajahi<br><em>Semesta.</em></h1>
+ <p>Tempat berkumpulnya para pencinta astronomi untuk belajar, berdiskusi, dan mengagumi luasnya alam semesta bersama.</p>
+ <div class="actions"><a class="btn primary" href="#join">Bergabung Sekarang ↗</a><a class="btn secondary" href="#about">Kenali ASC ↓</a></div>
+ <div class="stats"><div><b>∞</b><small>Keajaiban semesta</small></div><div><b>01</b><small>Komunitas</small></div><div><b>24/7</b><small>Rasa ingin tahu</small></div></div></div>
+ <div class="solar" aria-label="Animasi tata surya"><div class="orbit o1"><i class="planet p1"></i></div><div class="orbit o2"><i class="planet p2"></i></div><div class="orbit o3"><i class="planet p3"></i></div><div class="sun"></div><span class="orbit-caption">OUR SOLAR SYSTEM · 01</span></div>
+ <div class="scroll">SCROLL TO EXPLORE　↓</div>
+</section>
+<section class="wrap section" id="about"><div class="kicker">01 / WHO WE ARE</div><div class="section-head"><h2>Ruang untuk<br><em>para penjelajah.</em></h2><p>ASC (Astronomy Space Community) adalah komunitas untuk siapa pun yang tertarik pada astronomi. Tidak harus ahli—cukup punya rasa ingin tahu.</p></div>
+<div class="three"><article class="feature reveal"><b>✧</b><h3>Belajar Bersama</h3><p>Mengenal planet, bintang, galaksi, dan fenomena langit.</p><small>01</small></article><article class="feature reveal"><b>⌁</b><h3>Berbagi Wawasan</h3><p>Diskusi dan bertukar informasi seputar dunia astronomi.</p><small>02</small></article><article class="feature reveal"><b>◎</b><h3>Bangun Relasi</h3><p>Bertemu teman dengan minat eksplorasi yang sama.</p><small>03</small></article></div></section>
+<section class="wrap section" id="explore"><div class="kicker">02 / UNIVERSE GUIDE</div><div class="section-head"><h2>Semesta punya<br><em>banyak cerita.</em></h2><p>Kenali beberapa objek luar angkasa dan mulai perjalanan eksplorasimu.</p></div>
+<div class="three universe"><article class="space-card"><div class="art galaxy-art"><i></i></div><small>DEEP SPACE / 001</small><h3>Galaksi</h3><p>Kumpulan bintang, gas, debu, dan materi gelap yang terikat gravitasi.</p></article><article class="space-card"><div class="art planet-art"><i></i></div><small>SOLAR SYSTEM / 002</small><h3>Planet</h3><p>Dunia-dunia dengan karakter unik yang mengorbit sebuah bintang.</p></article><article class="space-card"><div class="art moon-art"><i></i></div><small>NIGHT SKY / 003</small><h3>Bulan</h3><p>Satelit alami Bumi yang menemani langit malam kita.</p></article></div></section>
+
+<section class="tools-section" id="tools"><div class="wrap section"><div class="kicker">03 / ASC EXPLORATION TOOLS</div><div class="section-head"><h2>Jelajahi lebih<br><em>jauh lagi.</em></h2><p>Gunakan fitur interaktif ASC untuk mengenal ruang angkasa dengan cara yang menyenangkan.</p></div>
+<div class="tool-grid">
+ <article class="tool-panel sky-panel reveal"><div class="panel-top"><span>01 / SKY MAP</span><span class="live-dot">● INTERACTIVE</span></div><h3>Peta Langit Mini</h3><p>Ilustrasi rasi bintang sederhana untuk eksplorasi awal.</p><canvas id="skyCanvas" width="700" height="380" aria-label="Peta bintang interaktif"></canvas><div class="sky-controls"><label>Nama pengamat<input id="observer" placeholder="Contoh: Jakarta" maxlength="35"></label><button class="btn secondary small" id="refreshSky">Acak Peta ✦</button></div><small class="hint">Peta ilustratif, bukan penunjuk posisi bintang presisi.</small></article>
+ <article class="tool-panel iss-panel reveal"><div class="panel-top"><span>02 / ISS TRACKER</span><span class="live-dot">● LIVE DATA</span></div><h3>International Space Station</h3><p>Lihat koordinat posisi ISS berdasarkan data publik.</p><div class="iss-orb"><div class="earth"></div><div class="satellite">✦</div></div><div class="coordinates"><div><small>LATITUDE</small><b id="lat">--</b></div><div><small>LONGITUDE</small><b id="lon">--</b></div><div><small>ALTITUDE</small><b id="alt">--</b></div></div><p class="status" id="issStatus">Menghubungkan ke layanan ISS…</p><button class="btn secondary small" id="refreshISS">Perbarui posisi ↻</button></article>
+ <article class="tool-panel quiz-panel reveal"><div class="panel-top"><span>03 / KNOWLEDGE TEST</span><span>20 QUESTIONS</span></div><h3>Astronomy Quiz</h3><p>Uji pengetahuanmu tentang alam semesta. Pilih jawaban terbaik.</p><div class="quiz-progress"><span id="quizProgress">PERTANYAAN 1 / 20</span><span id="quizScore">SKOR 0</span></div><div class="progress"><i id="progressBar"></i></div><h4 id="question">Planet terbesar di tata surya adalah…</h4><div class="answers" id="answers"></div><div class="quiz-bottom"><span id="quizFeedback">Pilih satu jawaban.</span><button class="btn primary small" id="nextQuestion" disabled>Selanjutnya →</button></div></article>
+ <article class="tool-panel news-panel reveal"><div class="panel-top"><span>04 / SPACE NEWS</span><span class="live-dot">● LATEST</span></div><h3>Berita Antariksa</h3><p>Berita terbaru dari komunitas eksplorasi antariksa.</p><div id="newsList" class="news-list"><div class="news-item"><b>Spaceflight News</b><small>Memuat berita terbaru…</small></div></div><small class="hint">Sumber: Spaceflight News API. Memerlukan koneksi internet.</small></article>
+</div></div></section>
+
+<section class="wrap section member-section"><div class="kicker">04 / COMMUNITY MEMBERS</div><div class="section-head"><h2>Member <em>directory.</em></h2><p>Daftar anggota yang mendaftar melalui browser/perangkat ini.</p></div><div class="member-summary"><div><b id="memberCount">0</b><small>ANGGOTA TERSIMPAN DI PERANGKAT INI</small></div><button class="btn secondary small" id="exportMembers">Ekspor CSV ↓</button></div><div class="member-list" id="memberList"><p class="empty">Belum ada anggota tersimpan di perangkat ini. Isi formulir untuk membuat entri pertama.</p></div><small class="hint">Catatan: data tersimpan lokal di browser, bukan database bersama. Pengunjung lain tidak dapat melihat data perangkat ini.</small></section>
+
+<section class="join-section" id="join"><div class="wrap section"><div class="kicker">05 / JOIN THE COMMUNITY</div><div class="join-layout"><div class="join-copy"><h2>Perjalananmu<br>dimulai <em>di sini.</em></h2><p>Isi formulir pendaftaran, unduh kartu anggota digitalmu, lalu lanjutkan ke grup WhatsApp ASC.</p><div class="steps"><span><b>1</b> Isi formulir</span><span><b>2</b> Download kartu</span><span><b>3</b> Masuk grup ASC</span></div></div>
+<form id="joinForm" class="join-form"><div class="form-meta"><span>MEMBERSHIP FORM</span><span>ASC / 2026</span></div><h3>Formulir Pendaftaran</h3><p>Lengkapi data berikut dengan benar.</p><div class="form-grid">
+<label>Nama lengkap<input name="name" required maxlength="45" placeholder="Nama kamu"></label><label>Umur<input name="age" type="number" min="7" max="99" required placeholder="Umur"></label>
+<label>Kelas / Pekerjaan<input name="class" required maxlength="40" placeholder="Contoh: X IPA"></label><label>Email<input name="email" type="email" required maxlength="70" placeholder="nama@email.com"></label>
+<label class="full">Hobi<input name="hobby" required maxlength="80" placeholder="Contoh: membaca, mengamati langit"></label><label class="full">Mengapa ingin bergabung dengan ASC?<textarea name="reason" rows="3" required maxlength="240" placeholder="Ceritakan alasanmu…"></textarea></label></div>
+<label class="agree"><input type="checkbox" required> Saya memastikan data yang diisi sudah benar.</label><button class="btn primary submit" type="submit">Buat Kartu Anggota ↗</button><small class="hint">Pendaftaran dan daftar anggota pada versi ini disimpan di browser perangkatmu saja.</small></form></div></div></section>
+<section class="wrap section faq"><div class="kicker">06 / QUICK QUESTIONS</div><div class="section-head"><h2>Pertanyaan <em>umum.</em></h2></div><div class="faq-list"><details><summary>Apakah harus ahli astronomi untuk bergabung?<b>＋</b></summary><p>Tidak. Siapa pun yang tertarik mempelajari astronomi boleh bergabung.</p></details><details><summary>Apakah kartu anggota bisa diunduh?<b>＋</b></summary><p>Ya, kartu anggota dapat diunduh sebagai gambar PNG setelah formulir diisi.</p></details><details><summary>Apakah data anggota terlihat oleh semua orang?<b>＋</b></summary><p>Belum. Data V2 tersimpan hanya di browser/perangkat yang digunakan untuk mendaftar.</p></details></div></section>
+</main>
+<footer class="wrap"><a class="brand" href="#home"><span class="logo">A<span>✦</span></span><span>ASC<small>ASTRONOMY SPACE COMMUNITY</small></span></a><p>Keep looking up. The universe is waiting.</p><small>© 2026 ASC Astronomy Space Community · V2</small></footer>
+
+<div class="modal" id="cardModal" aria-hidden="true"><div class="modal-box"><button class="close" id="closeModal">×</button><div class="success">✓ FORMULIR SELESAI</div><h2>Kartu anggota siap!</h2><p>Unduh kartu digitalmu terlebih dahulu, lalu lanjutkan ke grup ASC.</p><div class="member-card" id="memberCard"><div class="card-brand">✦ ASC <small>ASTRONOMY SPACE COMMUNITY</small></div><div class="card-orbit"><i></i></div><div class="card-label">COMMUNITY MEMBER</div><div class="card-name" id="cardName">NAMA ANGGOTA</div><div class="card-details"><span>MEMBER SINCE<b id="cardYear">2026</b></span><span>AGE<b id="cardAge">--</b></span></div><div class="card-id" id="cardId">ASC-MEMBER</div></div><button class="btn primary full-btn" id="downloadCard">↓ Download Kartu Anggota PNG</button><a class="btn secondary full-btn" id="groupLink" href="https://chat.whatsapp.com/LUHyfoqgzJU0IBdau080EV?s=cl&p=a&iam=2" target="_blank" rel="noopener">Lanjut ke Grup ASC ↗</a><small class="hint">Simpan kartu anggota sebelum masuk grup.</small></div></div>
+<script src="app.js"></script>
+</body></html>
